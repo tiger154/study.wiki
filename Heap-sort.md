@@ -16,3 +16,7 @@
 left_index = 2 * index + 1
 right_index = 2 * index + 2
 ```   
+- Fomular to find parent node
+```
+left_index = index/2
+```   
